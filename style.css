@@ -1,0 +1,30 @@
+section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 800px;
+    margin: 0 auto;
+    gap: 15px;
+}
+.top{
+    text-align: center;
+    margin: 20px 0;
+}
+section div{
+    width: 200px;
+    height: 200px;
+    background-color: steelblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 26px;
+}
+button{
+    padding: 8px 40px;
+    background-color: steelblue;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 20px;
+}
